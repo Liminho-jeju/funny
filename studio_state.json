@@ -1,0 +1,65 @@
+{
+  "updated_at": "2026-11-28T02:34:00+09:00",
+  "studio_status": "working",
+  "current_project": {
+    "title": "초기 테스트 및 파이프라인 구축",
+    "line": "Line A · 팟캐스트/쇼츠",
+    "phase": "대기"
+  },
+  "agents": {
+    "cos": {
+      "status": "working",
+      "task": "가상 사무실 LIVE 연동 개조 마무리 — studio_state.json 5초 폴링과 approvals 문서 뷰어를 점검 중입니다.",
+      "updated_at": "2026-11-28T02:34:00+09:00"
+    },
+    "cso": {
+      "status": "idle",
+      "task": "레드팀 규칙 v0.1 로드 완료. 첫 기획안 상신 시 착수합니다.",
+      "updated_at": "2026-11-28T02:20:00+09:00"
+    },
+    "qa": {
+      "status": "idle",
+      "task": "법률·표현 리스크 기준표 대기 중. 검수 대상 원고 없음.",
+      "updated_at": "2026-11-28T02:20:00+09:00"
+    },
+    "content": {
+      "status": "idle",
+      "task": "Line A 첫 팟캐스트 썰 메모(3줄) 수집 대기 중입니다.",
+      "updated_at": "2026-11-28T02:20:00+09:00"
+    },
+    "art": {
+      "status": "idle",
+      "task": "캐릭터 시드 보드(치즈·불·퍼) 점검 대기 중입니다.",
+      "updated_at": "2026-11-28T02:20:00+09:00"
+    },
+    "finance": {
+      "status": "idle",
+      "task": "수익 모델 초안 대기 중. 첫 기안서 확정 후 착수합니다.",
+      "updated_at": "2026-11-28T02:20:00+09:00"
+    },
+    "marketing": {
+      "status": "idle",
+      "task": "채널 개설·SEO 키워드 세팅 대기 중입니다.",
+      "updated_at": "2026-11-28T02:20:00+09:00"
+    }
+  },
+  "approvals": [],
+  "outputs_count": {
+    "podcast_shorts": 0,
+    "webnovel": 0,
+    "blog_threads": 0,
+    "digital_products": 0
+  },
+  "recent_logs": [
+    {
+      "at": "2026-11-28T02:30:00+09:00",
+      "agent": "SYSTEM",
+      "text": "가상 사무실 대시보드 studio_state.json 최초 생성 — 5초 폴링 연동 개시."
+    },
+    {
+      "at": "2026-11-28T02:34:00+09:00",
+      "agent": "COS",
+      "text": "초기 테스트 및 파이프라인 구축 착수. 7개 부서 대기 상태, approvals/ 비어 있음."
+    }
+  ]
+}
