@@ -1,16 +1,16 @@
 {
-  "updated_at": "2026-11-28T02:34:00+09:00",
+  "updated_at": "2026-11-28T02:51:00+09:00",
   "studio_status": "working",
   "current_project": {
     "title": "초기 테스트 및 파이프라인 구축",
     "line": "Line A · 팟캐스트/쇼츠",
-    "phase": "대기"
+    "phase": "제작"
   },
   "agents": {
     "cos": {
-      "status": "working",
-      "task": "가상 사무실 LIVE 연동 개조 마무리 — studio_state.json 5초 폴링과 approvals 문서 뷰어를 점검 중입니다.",
-      "updated_at": "2026-11-28T02:34:00+09:00"
+      "status": "done",
+      "task": "테스트 기안서 001호 상신 완료",
+      "updated_at": "2026-11-28T02:51:00+09:00"
     },
     "cso": {
       "status": "idle",
@@ -18,14 +18,14 @@
       "updated_at": "2026-11-28T02:20:00+09:00"
     },
     "qa": {
-      "status": "idle",
-      "task": "법률·표현 리스크 기준표 대기 중. 검수 대상 원고 없음.",
-      "updated_at": "2026-11-28T02:20:00+09:00"
+      "status": "reviewing",
+      "task": "특정성 블러·말투 검수 중",
+      "updated_at": "2026-11-28T02:51:00+09:00"
     },
     "content": {
-      "status": "idle",
-      "task": "Line A 첫 팟캐스트 썰 메모(3줄) 수집 대기 중입니다.",
-      "updated_at": "2026-11-28T02:20:00+09:00"
+      "status": "working",
+      "task": "테스트 15초 쇼츠 대본 작성 중",
+      "updated_at": "2026-11-28T02:51:00+09:00"
     },
     "art": {
       "status": "idle",
@@ -43,14 +43,38 @@
       "updated_at": "2026-11-28T02:20:00+09:00"
     }
   },
-  "approvals": [],
+  "approvals": [
+    {
+      "id": "test-001",
+      "title": "[테스트 001호] 치즈·불·퍼 첫 인사 15초",
+      "file": "approvals/2026-11-28_test_001.md",
+      "requested_by": "COS",
+      "status": "pending",
+      "created_at": "2026-11-28T02:51:00+09:00"
+    }
+  ],
   "outputs_count": {
-    "podcast_shorts": 0,
+    "podcast_shorts": 1,
     "webnovel": 0,
     "blog_threads": 0,
     "digital_products": 0
   },
   "recent_logs": [
+    {
+      "at": "2026-11-28T02:51:00+09:00",
+      "agent": "COS",
+      "text": "테스트 기안서 001호 상신 — 치즈·불·퍼 첫 인사 15초 쇼츠 대본, 결재 대기."
+    },
+    {
+      "at": "2026-11-28T02:51:00+09:00",
+      "agent": "CONTENT",
+      "text": "15초 쇼츠 대본 작성 착수 (0~3초 치즈 / 3~8초 불 / 8~13초 퍼 / 13~15초 합창)."
+    },
+    {
+      "at": "2026-11-28T02:51:00+09:00",
+      "agent": "QA",
+      "text": "특정성 블러·말투 검수 착수. 실명·연상 표현 없음 1차 확인."
+    },
     {
       "at": "2026-11-28T02:30:00+09:00",
       "agent": "SYSTEM",
