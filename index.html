@@ -551,7 +551,7 @@ function decoDesk(){
       </svg>
     </div>
     <div class="desk-s"><span class="led"></span><span>보관 공간</span><span class="when">ARCHIVE</span></div>
-    <p class="desk-t">지난 기안서·쑰 소재 보드는 archive/ 에 보관합니다.</p>
+    <p class="desk-t">지난 기안서·썰 소재 보드는 archive/ 에 보관합니다.</p>
     <div class="bar"><span style="width:0"></span></div>
   </article>`;
 }
@@ -757,7 +757,7 @@ function mdToHtml(src){
     if (!line.trim()) { i += 1; continue; }
     if (isHr(line)) { out.push('<hr>'); i += 1; continue; }
     if ((m = line.match(/^\s{0,3}(#{1,6})\s+(.*)$/))) {
-      const lv = Math.min(6, Math.max(2, m[1].length));
+      const lv = Math.min(6, m[1].length);
       out.push('<h' + lv + '>' + mdInline(m[2]) + '</h' + lv + '>');
       i += 1; continue;
     }
