@@ -466,36 +466,16 @@ function screenContent(s){
 }
 
 function sceneSVG(s){
-  const working = s === 'working';
   return `<svg viewBox="0 0 200 96" aria-hidden="true">
-    <!-- wall -->
-    <line x1="12" y1="15" x2="52" y2="15" stroke="#E6E3D9"/>
-    <rect x="16" y="6.5" width="3" height="8.5" fill="#D7D3C5"/>
-    <rect x="21" y="9" width="3" height="6" fill="#CAC5B5"/>
-    <rect x="26" y="7.5" width="2.6" height="7.5" fill="#DEDACE"/>
-    <!-- plant -->
-    <g>
-      <path d="M188 70V57" stroke="#9BA88F" stroke-width="1.2"/>
-      <path d="M188 57c-6-1-9-6-8-11 5 0 9 4 8 11z" fill="#AEBBA2"/>
-      <path d="M188 60c6-1 9-5 8-10-5 0-9 4-8 10z" fill="#94A387"/>
-      <rect x="183" y="69" width="11" height="8" rx="1" fill="#E7E3D7" stroke="#CFCAB9"/>
-    </g>
-    <!-- lamp -->
-    <g>
-      <line x1="170" y1="71" x2="170" y2="48.5" stroke="#C4BFB0" stroke-width="1.4"/>
-      <path d="M161.6 48.6a8.4 8.4 0 0 1 16.8 0z" fill="#E2DED0" stroke="#C6C1B2"/>
-      <ellipse class="lampGlow" cx="170" cy="49.8" rx="6.4" ry="1.8" fill="#FFD8A8" opacity=".4"/>
-    </g>
-    <!-- person -->
+    <!-- person (behind the desk) -->
     <g class="person">
-      <path d="M44 71c0-12 6-18 14-18s14 6 14 18z" fill="#3B4046"/>
-      <path d="M70 58.5c9 4 14 9 18 14.2" fill="none" stroke="#3B4046" stroke-width="3.4" stroke-linecap="round"/>
-      <circle cx="58" cy="42" r="9.2" fill="#2B2B27"/>
-      <circle cx="58" cy="44.6" r="7.6" fill="#F1E4D1"/>
-      <path d="M49.2 40.6c2.6-4.4 6-5.6 8.8-5.6s6.2 1.2 8.8 5.6c-5.6-2.6-12-2.6-17.6 0z" fill="#2B2B27"/>
+      <path d="M48 71c0-12 6.4-18 15-18s15 6 15 18z" fill="#3B4046"/>
+      <circle cx="63" cy="42" r="9.2" fill="#2B2B27"/>
+      <circle cx="63" cy="44.6" r="7.6" fill="#F1E4D1"/>
+      <path d="M54.2 40.6c2.6-4.4 6-5.6 8.8-5.6s6.2 1.2 8.8 5.6c-5.6-2.6-12-2.6-17.6 0z" fill="#2B2B27"/>
     </g>
     <!-- monitor -->
-    <rect x="66" y="19" width="76" height="45" rx="2" fill="#E9E6DC" stroke="#D2CEBF"/>
+    <rect x="66" y="18" width="76" height="46" rx="2" fill="#E9E6DC" stroke="#D2CEBF"/>
     <rect x="70" y="22" width="68" height="36" fill="#22221E"/>
     ${screenContent(s)}
     <rect x="100" y="64" width="8" height="5" fill="#D2CEBF"/>
@@ -503,18 +483,35 @@ function sceneSVG(s){
     <!-- desk -->
     <rect x="6" y="71" width="188" height="21" fill="#EFEDE4" stroke="#D9D5C6"/>
     <line x1="6" y1="71.6" x2="194" y2="71.6" stroke="#FFFDF6"/>
+    <!-- keyboard -->
     <rect x="86" y="75.4" width="46" height="7.4" rx="1.6" fill="#DAD6C8" stroke="#C8C3B3"/>
     <line x1="98" y1="77" x2="98" y2="81.6" stroke="#C6C1B1"/>
     <line x1="110" y1="77" x2="110" y2="81.6" stroke="#C6C1B1"/>
     <line x1="122" y1="77" x2="122" y2="81.6" stroke="#C6C1B1"/>
+    <!-- arms + hands on keys -->
     <g class="hands">
-      <circle class="h1" cx="92" cy="74.5" r="2.9" fill="#EFDCC6"/>
-      <circle class="h2" cx="102" cy="74.5" r="2.9" fill="#EFDCC6"/>
+      <path d="M70 59c9 2 16 7 19 13.4" fill="none" stroke="#3B4046" stroke-width="3.2" stroke-linecap="round"/>
+      <path d="M56 61c13 4 27 8 42 12.4" fill="none" stroke="#3B4046" stroke-width="3.2" stroke-linecap="round"/>
+      <circle class="h1" cx="90.5" cy="74" r="2.9" fill="#EFDCC6"/>
+      <circle class="h2" cx="99.5" cy="74" r="2.9" fill="#EFDCC6"/>
     </g>
-    <rect x="45" y="75.8" width="14" height="1.6" fill="#FCFAF4" stroke="#D8D4C5"/>
-    <rect x="46.5" y="73.9" width="14" height="1.6" fill="#FCFAF4" stroke="#D8D4C5"/>
-    <path d="M26.5 76h9v6.4a2 2 0 0 1-2 2h-5a2 2 0 0 1-2-2z" fill="#FCFAF4" stroke="#CFCAB9"/>
-    <path d="M35.5 78h2.2a2.4 2.4 0 0 1 0 4.8h-2.2" fill="none" stroke="#CFCAB9"/>
+    <!-- papers -->
+    <rect x="138" y="75.9" width="15" height="1.6" fill="#FCFAF4" stroke="#D8D4C5"/>
+    <rect x="139.5" y="74" width="15" height="1.6" fill="#FCFAF4" stroke="#D8D4C5"/>
+    <!-- mug -->
+    <path d="M24.5 75.6h9v6.4a2 2 0 0 1-2 2h-5a2 2 0 0 1-2-2z" fill="#FCFAF4" stroke="#CFCAB9"/>
+    <path d="M33.5 77.6h2.2a2.4 2.4 0 0 1 0 4.8h-2.2" fill="none" stroke="#CFCAB9"/>
+    <!-- books -->
+    <rect x="163" y="67.4" width="15" height="3" fill="#CBD1C5"/>
+    <rect x="164" y="64.2" width="14" height="3" fill="#DED5C4"/>
+    <rect x="162.5" y="61" width="13" height="3" fill="#B9C1B7"/>
+    <!-- plant -->
+    <g>
+      <path d="M186 73V58" stroke="#9BA88F" stroke-width="1.2"/>
+      <path d="M186 58c-6-1-9-6-8-11 5 0 9 4 8 11z" fill="#AEBBA2"/>
+      <path d="M186 61c6-1 9-5 8-10-5 0-9 4-8 10z" fill="#94A387"/>
+      <rect x="181" y="72" width="11" height="7" rx="1" fill="#E7E3D7" stroke="#CFCAB9"/>
+    </g>
   </svg>`;
 }
 
